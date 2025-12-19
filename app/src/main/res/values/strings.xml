@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">CareMate</string>
+
+    <string name="title_care_plan">My Care Plan</string>
+    <string name="content_description_care_plan_tabs">Care plan navigation tabs</string>
+
+    <string name="onboarding_next">NEXT</string>
+    <string name="onboarding_finish">FINISH</string>
+    <string name="onboarding_skip">SKIP</string>
+    <string name="don_t_have_an_account_sign_up">Don\'t have an account? Sign Up.</string>
+    <string name="sign_in">SIGN IN</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="password">Password</string>
+    <string name="email_address">Email Address</string>
+
+
+    <string name="welcome_caregiver">Welcome Back, Caregiver!</string>
+    <string name="title_profile_summary">Profile Summary</string>
+    <string name="title_notifications">Notifications</string>
+
+    <string name="loading_notifications">Loading notifications...</string>
+
+    <string name="label_hourly_rate_format">Hourly Rate: $%.2f/hr</string>
+
+    <string name="notification_summary_format">New Requests: %1$d | System Alerts: %2$d</string>
+
+    <string name="title_find_caregiver">Find a Caregiver</string>
+    <string name="hint_search_caregiver">Search by location, skill, or gender</string>
+    <string name="title_recommended_caregivers">Recommended for You</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_requests">Requests</string>
+    <string name="nav_my_jobs">My Jobs</string>
+    <string name="nav_earnings">Earnings</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="button_view_job_requests">View Job Requests</string>
+    <string name="button_accept">Accept</string>
+    <string name="button_ignore">Ignore</string>
+    <string name="button_edit_profile">Edit Profile &amp; Rate</string>
+    <string name="button_upload_documents">Upload ID / Certificates</string>
+    <string name="button_edit_availability">Edit Days &amp; Hours</string>
+    <string name="button_save_all_settings">Save All Settings</string>
+
+    <string name="job_location_format">Location: %s</string>
+    <string name="job_duration_format">Duration: %s</string>
+    <string name="job_type_format">Type: %s</string>
+    <string name="profile_rating_format">Rating: %.1f/5.0</string>
+    <string name="profile_experience_format">Experience: %d Years</string>
+
+</resources>

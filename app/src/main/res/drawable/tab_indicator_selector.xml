@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Selected state (active page dot) - Using the app's primary color -->
+    <item android:state_selected="true">
+        <shape android:shape="oval">
+            <!-- FIX: Changed missing @color/colorAccent to the defined @color/teal_700 -->
+            <solid android:color="@color/teal_700" />
+            <size android:width="12dp" android:height="12dp" />
+        </shape>
+    </item>
+    <!-- Default state (inactive page dot) -->
+    <item>
+        <shape android:shape="oval">
+            <!-- Using a light grey color for inactive state -->
+            <solid android:color="#CCCCCC" />
+            <!-- Reduced size for inactive dot for visual distinction -->
+            <size android:width="8dp" android:height="8dp" />
+        </shape>
+    </item>
+</selector>

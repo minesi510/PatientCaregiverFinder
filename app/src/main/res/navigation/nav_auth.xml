@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_auth"
+    app:startDestination="@id/signInFragment">
+
+    <!-- The initial login screen -->
+    <fragment
+        android:id="@+id/signInFragment"
+        android:name="com.example.caremate.auth.SignInFragment"
+        android:label="Sign In"
+        tools:layout="@layout/fragment_sign_in" />
+
+    <!-- Add fragments for SignUp, ForgotPassword, etc., here if building a full flow -->
+
+</navigation>

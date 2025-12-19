@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:gravity="center_horizontal"
+    tools:context=".PreferenceSetupActivity">
+
+    <TextView
+        android:id="@+id/tv_setup_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tell us about yourself"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="48dp" />
+
+    <TextView
+        android:id="@+id/tv_setup_prompt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Are you a Caregiver or a Patient?"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btn_role_caregiver"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="I am a Caregiver"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btn_role_patient"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="I am a Patient"
+        android:padding="16dp"
+        android:layout_marginBottom="48dp"/>
+
+    <Button
+        android:id="@+id/btn_finish_setup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Continue to CareMate"
+        android:enabled="true"
+        android:padding="16dp"
+        android:backgroundTint="@color/colorPrimary" /> </LinearLayout>

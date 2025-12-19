@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph_caregiver" app:startDestination="@id/homeFragment"> <fragment
+    android:id="@+id/homeFragment" android:name="com.example.caremate.ui.CaregiverHomeFragment"
+    android:label="Home"
+    tools:layout="@layout/fragment_home_caregiver">
+    <action
+        android:id="@+id/action_caregiverHomeFragment_to_jobRequestsFragment"
+        app:destination="@id/jobRequestsFragment" />
+</fragment>
+
+    <fragment
+        android:id="@+id/jobRequestsFragment"
+        android:name="com.example.caremate.ui.CaregiverJobRequestsFragment"
+        android:label="Job Requests"
+        tools:layout="@layout/fragment_job_requests_caregiver" />
+
+    <fragment
+        android:id="@+id/myJobsFragment"
+        android:name="com.example.caremate.ui.CaregiverMyJobsFragment"
+        android:label="My Jobs"
+        tools:layout="@layout/fragment_my_jobs_caregiver" />
+
+    <fragment
+        android:id="@+id/earningsFragment"
+        android:name="com.example.caremate.ui.CaregiverEarningsFragment"
+        android:label="Earnings"
+        tools:layout="@layout/fragment_earnings_caregiver" />
+
+    <fragment
+        android:id="@+id/profileSettingsFragment"
+        android:name="com.example.caremate.ui.CaregiverProfileSettingsFragment"
+        android:label="Profile Settings"
+        tools:layout="@layout/fragment_profile_settings_caregiver" />
+</navigation>

@@ -1,0 +1,27 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/jobRequestsFragment"
+        android:icon="@drawable/ic_list"
+        android:title="Requests" />
+
+    <item
+        android:id="@+id/myJobsFragment"
+        android:icon="@drawable/ic_assignment"
+        android:title="My Jobs" />
+
+    <item
+        android:id="@+id/earningsFragment"
+        android:icon="@drawable/ic_money"
+        android:title="Earnings" />
+
+    <item
+        android:id="@+id/profileSettingsFragment"
+        android:icon="@drawable/ic_person"
+        android:title="Profile" />
+</menu>
